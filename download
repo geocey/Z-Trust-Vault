@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+results/
+figures/
+# 10^5-event datasets are 53-58 MB each (GitHub warns above 50 MB).
+# They are recreated byte for byte by:  python generate_alice.py
+output/alice_natural_D100000.csv
+output/alice_balanced_D100000.csv

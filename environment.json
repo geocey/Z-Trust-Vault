@@ -1,0 +1,11 @@
+{
+  "CPU": "12th Gen Intel(R) Core(TM) i7-1255U",
+  "logical_cpus": 12,
+  "RAM": "15.7 GiB",
+  "OS": "Windows-11-10.0.26300-SP0",
+  "Python": "3.13.0",
+  "hash_backend": "OpenSSL 3.0.15 3 Sep 2024",
+  "bplus_order": 32,
+  "runs": 10,
+  "timer": "time.perf_counter_ns, GC disabled in timed sections"
+}
