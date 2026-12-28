@@ -71,5 +71,4 @@ fresh results to `results/` without touching them; timings will differ by machin
 deterministic results (storage, heights, group sizes, class changes) are identical.
 
 ## Data
-Datasets: Mendeley Data, version 2 (DOI to be added). Version 1 (doi:10.17632/x5ctb3tv3r.1)
-holds the datasets of the original submission.
+Datasets: Mendeley Data, version 2 . https://data.mendeley.com/datasets/x5ctb3tv3r/2
